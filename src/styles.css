@@ -1,0 +1,342 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Basmala Farm design system.
+ * Brand: purple / pink / orange / blue. No green.
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-pink: var(--brand-pink);
+  --color-orange: var(--brand-orange);
+  --color-blue: var(--brand-blue);
+  --color-surface: var(--surface);
+  --color-tint-purple: var(--brand-tint-purple);
+  --color-tint-warm: var(--brand-tint-warm);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --radius: 1rem;
+
+  /* Basmala Farm brand tokens */
+  --brand-primary: #43246a;
+  --brand-secondary: #7b2cbf;
+  --brand-pink: #e35086;
+  --brand-orange: #ff9a4d;
+  --brand-blue: #4a8fe7;
+  --brand-bg: #ffffff;
+  --brand-light: #f6f7fa;
+  --brand-tint-purple: #fbf8fd;
+  --brand-tint-warm: #fff8f5;
+  --brand-text: #17151c;
+  --gradient-brand: linear-gradient(90deg, #ff8a4c, #e35086, #8b3fc7, #4a8fe7);
+
+  --background: var(--brand-bg);
+  --surface: var(--brand-light);
+  --foreground: var(--brand-text);
+  --card: #ffffff;
+  --card-foreground: var(--brand-text);
+  --popover: #ffffff;
+  --popover-foreground: var(--brand-text);
+  --primary: var(--brand-primary);
+  --primary-foreground: #ffffff;
+  --secondary: var(--brand-secondary);
+  --secondary-foreground: #ffffff;
+  --muted: var(--brand-light);
+  --muted-foreground: #6b6577;
+  --accent: #f3e9fb;
+  --accent-foreground: var(--brand-primary);
+  --destructive: oklch(0.58 0.22 20);
+  --destructive-foreground: #ffffff;
+  --border: #ebe7f1;
+  --input: #e5e0ee;
+  --ring: var(--brand-secondary);
+  --shadow-soft: 0 10px 30px -12px rgb(67 36 106 / 0.18);
+  --shadow-card: 0 18px 40px -20px rgb(67 36 106 / 0.28);
+  --shadow-glow: 0 12px 28px -12px rgb(227 80 134 / 0.45);
+  --chart-1: var(--brand-orange);
+  --chart-2: var(--brand-pink);
+  --chart-3: var(--brand-secondary);
+  --chart-4: var(--brand-blue);
+  --chart-5: var(--brand-primary);
+  --sidebar: var(--brand-primary);
+  --sidebar-foreground: #f7f3fb;
+  --sidebar-primary: var(--brand-pink);
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #56307f;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #6a4a93;
+  --sidebar-ring: var(--brand-pink);
+}
+
+
+.dark {
+  --background: oklch(0.17 0.03 300);
+  --surface: oklch(0.22 0.04 300);
+  --foreground: oklch(0.97 0.01 300);
+  --card: oklch(0.22 0.04 300);
+  --card-foreground: oklch(0.97 0.01 300);
+  --popover: oklch(0.22 0.04 300);
+  --popover-foreground: oklch(0.97 0.01 300);
+  --primary: oklch(0.72 0.16 315);
+  --primary-foreground: oklch(0.17 0.03 300);
+  --secondary: oklch(0.3 0.08 300);
+  --secondary-foreground: oklch(0.97 0.01 300);
+  --muted: oklch(0.28 0.05 300);
+  --muted-foreground: oklch(0.72 0.03 300);
+  --accent: oklch(0.32 0.08 320);
+  --accent-foreground: oklch(0.97 0.01 300);
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 16%);
+  --ring: oklch(0.72 0.16 315);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3 {
+    letter-spacing: 0;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
+  }
+}
+
+@utility gradient-brand {
+  background-image: var(--gradient-brand);
+}
+
+@utility text-gradient {
+  background-image: var(--gradient-brand);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+@utility shadow-soft {
+  box-shadow: var(--shadow-soft);
+}
+
+@utility shadow-card {
+  box-shadow: var(--shadow-card);
+}
+
+@utility hover-lift {
+  transition:
+    transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-card);
+  }
+}
+
+/* One shared card language across the whole site */
+@utility brand-card {
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background-color: var(--card);
+  box-shadow: var(--shadow-soft);
+  transition:
+    transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    border-color: color-mix(in srgb, var(--brand-secondary) 28%, transparent);
+    box-shadow: var(--shadow-card);
+  }
+}
+
+/* Light neutral surface for image areas / placeholders */
+@utility image-surface {
+  background-image: linear-gradient(140deg, var(--brand-light), var(--brand-tint-purple));
+}
+
+@utility btn-brand {
+  background-image: var(--gradient-brand);
+  color: #fff;
+  border: 0;
+  box-shadow: var(--shadow-soft);
+  transition:
+    transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.25s ease,
+    filter 0.25s ease;
+
+  &:hover {
+    filter: saturate(1.08);
+    box-shadow: var(--shadow-glow);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+@utility btn-outline-brand {
+  background-color: var(--brand-bg);
+  border: 1px solid color-mix(in srgb, var(--brand-secondary) 45%, transparent);
+  color: var(--brand-secondary);
+  transition:
+    background-color 0.25s ease,
+    transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.25s ease;
+
+  &:hover {
+    background-color: var(--brand-tint-purple);
+    color: var(--brand-primary);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-soft);
+  }
+}
+
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes float-soft {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@utility animate-fade-up {
+  animation: fade-up 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@utility animate-fade-in {
+  animation: fade-in 0.5s ease-out both;
+}
+
+@utility animate-scale-in {
+  animation: scale-in 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@utility animate-float {
+  animation: float-soft 6s ease-in-out infinite;
+}
+
+@utility reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+
+  &[data-visible="true"] {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
